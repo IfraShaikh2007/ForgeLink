@@ -75,3 +75,5 @@ Thumbs.db
 
 # Ignore Spring Boot application properties
 **/src/main/resources/application.properties
+# Local database backup
+forgelink_backup.sql
