@@ -1,0 +1,77 @@
+
+# =====================================
+# JAVA / SPRING BOOT
+# =====================================
+HELP.md
+target/
+build/
+*.class
+*.log
+
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# =====================================
+# FRONTEND — REACT / VITE
+# =====================================
+**/node_modules/
+**/dist/
+**/.vite/
+
+# =====================================
+# ENVIRONMENT VARIABLES / SECRETS
+# =====================================
+.env
+.env.*
+!.env.example
+
+application-local.properties
+application-secret.properties
+
+# =====================================
+# UPLOADED FILES
+# =====================================
+**/uploads/
+
+# =====================================
+# STS
+# =====================================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# =====================================
+# INTELLIJ IDEA
+# =====================================
+.idea
+*.iws
+*.iml
+*.ipr
+
+# =====================================
+# NETBEANS
+# =====================================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# =====================================
+# VS CODE
+# =====================================
+.vscode/
+
+# =====================================
+# OPERATING SYSTEM
+# =====================================
+.DS_Store
+Thumbs.db
+
+# Ignore Spring Boot application properties
+**/src/main/resources/application.properties

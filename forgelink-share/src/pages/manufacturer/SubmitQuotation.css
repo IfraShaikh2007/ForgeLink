@@ -1,0 +1,216 @@
+
+.submit-quotation-page {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  color: #1e293b;
+}
+
+/* HEADER */
+
+.submit-quotation-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  margin-bottom: 24px;
+  border: 1px solid #dbeafe;
+  border-radius: 7px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.submit-quotation-back:hover {
+  background: #dbeafe;
+  border-color: #bfdbfe;
+}
+
+.submit-quotation-header {
+  margin-bottom: 28px;
+}
+
+.submit-quotation-eyebrow {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 8px;
+}
+
+.submit-quotation-header h1 {
+  color: #17324d;
+  font-size: 27px;
+  font-weight: 750;
+  margin: 0 0 9px;
+}
+
+.submit-quotation-header p:last-child {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* FORM */
+
+.submit-quotation-form {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+.submit-quotation-section {
+  margin-bottom: 30px;
+}
+
+.submit-quotation-section h2 {
+  color: #17324d;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.submit-quotation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.submit-quotation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.submit-quotation-field label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.submit-quotation-field input,
+.submit-quotation-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.submit-quotation-field input:focus,
+.submit-quotation-field textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.submit-quotation-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit-quotation-field small {
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ERROR */
+
+.submit-quotation-error {
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+/* ACTIONS */
+
+.submit-quotation-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 22px;
+  border-top: 1px solid #edf0f4;
+}
+
+.submit-quotation-cancel,
+.submit-quotation-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.submit-quotation-cancel {
+  background: #ffffff;
+  border: 1px solid #dbe2ea;
+  color: #475569;
+}
+
+.submit-quotation-cancel:hover {
+  background: #f8fafc;
+}
+
+.submit-quotation-submit {
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  color: #ffffff;
+}
+
+.submit-quotation-submit:hover {
+  background: #1d4ed8;
+}
+
+.submit-quotation-submit:disabled,
+.submit-quotation-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+  .submit-quotation-form {
+    padding: 20px;
+  }
+
+  .submit-quotation-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .submit-quotation-header h1 {
+    font-size: 23px;
+  }
+
+  .submit-quotation-actions {
+    flex-direction: column-reverse;
+  }
+
+  .submit-quotation-actions button {
+    width: 100%;
+  }
+}

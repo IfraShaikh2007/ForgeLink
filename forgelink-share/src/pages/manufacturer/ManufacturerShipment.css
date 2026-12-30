@@ -1,0 +1,549 @@
+
+/* =========================================
+   MANUFACTURER SHIPMENT — PROFESSIONAL UI
+========================================= */
+
+.manufacturer-shipment-page {
+  --shipment-primary: #2563eb;
+  --shipment-primary-hover: #1d4ed8;
+  --shipment-heading: #17324d;
+  --shipment-text: #334155;
+  --shipment-muted: #64748b;
+  --shipment-border: #e8ebef;
+  --shipment-background: #f7f8fa;
+  --shipment-surface: #ffffff;
+  --shipment-hover: #f1f5f9;
+
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 24px 36px 34px;
+  background: var(--shipment-background);
+  color: var(--shipment-text);
+  font-family: Inter, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.manufacturer-shipment-page *,
+.manufacturer-shipment-page *::before,
+.manufacturer-shipment-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.manufacturer-shipment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.shipment-eyebrow {
+  margin: 0 0 8px;
+  color: var(--shipment-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.manufacturer-shipment-header h1 {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 700;
+  color: var(--shipment-heading);
+}
+
+.shipment-subtitle {
+  margin: 9px 0 0;
+  color: var(--shipment-muted);
+  font-size: 14px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.shipment-refresh-button,
+.shipment-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #d8e0eb;
+  border-radius: 8px;
+  background: var(--shipment-surface);
+  color: var(--shipment-text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.shipment-refresh-button:hover,
+.shipment-secondary-button:hover {
+  background: var(--shipment-hover);
+  border-color: #cbd5e1;
+}
+
+.shipment-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 15px;
+  border: 1px solid var(--shipment-primary);
+  border-radius: 7px;
+  background: var(--shipment-primary);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.shipment-primary-button:hover {
+  background: var(--shipment-primary-hover);
+}
+
+.shipment-primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.shipment-update-button {
+  padding: 8px 10px;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.shipment-update-button:hover {
+  background: #dbeafe;
+}
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.shipment-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.shipment-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid var(--shipment-border);
+  border-radius: 11px;
+  background: var(--shipment-surface);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.shipment-summary-icon,
+.shipment-order-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: var(--shipment-primary);
+}
+
+.shipment-summary-card p {
+  margin: 0 0 5px;
+  color: var(--shipment-muted);
+  font-size: 12px;
+}
+
+.shipment-summary-card h2 {
+  margin: 0;
+  color: var(--shipment-heading);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.shipment-section {
+  margin-bottom: 30px;
+  padding: 23px;
+  border: 1px solid var(--shipment-border);
+  border-radius: 11px;
+  background: var(--shipment-surface);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.shipment-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+.shipment-section-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--shipment-heading);
+}
+
+.shipment-section-heading p {
+  margin: 6px 0 0;
+  color: var(--shipment-muted);
+  font-size: 13px;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.shipment-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 38px 20px;
+  color: var(--shipment-muted);
+  text-align: center;
+}
+
+.shipment-empty-state h3 {
+  margin: 13px 0 6px;
+  color: var(--shipment-heading);
+  font-size: 15px;
+}
+
+.shipment-empty-state p {
+  max-width: 430px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   ELIGIBLE ORDERS
+========================================= */
+
+.shipment-eligible-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.shipment-order-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 18px;
+  padding: 17px;
+  border: 1px solid var(--shipment-border);
+  border-radius: 9px;
+  background: var(--shipment-surface);
+}
+
+.shipment-order-information {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.shipment-order-information h3 {
+  margin: 0;
+  color: var(--shipment-heading);
+  font-size: 14px;
+}
+
+.shipment-order-information p {
+  margin: 5px 0 0;
+  color: var(--shipment-muted);
+  font-size: 12px;
+}
+
+.shipment-order-action {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* =========================================
+   CREATE SHIPMENT FORM
+========================================= */
+
+.shipment-create-form {
+  grid-column: 1 / -1;
+  padding-top: 20px;
+  border-top: 1px solid var(--shipment-border);
+}
+
+.shipment-create-form h3 {
+  margin: 0 0 17px;
+  color: var(--shipment-heading);
+  font-size: 15px;
+}
+
+.shipment-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 18px;
+}
+
+.shipment-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.shipment-form-group label {
+  color: var(--shipment-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.shipment-form-group input,
+.shipment-form-group textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #d8e0eb;
+  border-radius: 7px;
+  outline: none;
+  background: var(--shipment-surface);
+  color: var(--shipment-text);
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shipment-form-group input:focus,
+.shipment-form-group textarea:focus {
+  border-color: var(--shipment-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.shipment-form-group textarea {
+  resize: vertical;
+}
+
+.shipment-full-width {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   SHIPMENT TABLE
+========================================= */
+
+.shipment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.shipment-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.shipment-table th {
+  padding: 13px 12px;
+  border-bottom: 1px solid var(--shipment-border);
+  color: var(--shipment-muted);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.shipment-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--shipment-text);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.shipment-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.shipment-table strong {
+  color: var(--shipment-heading);
+}
+
+.shipment-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* =========================================
+   SHIPMENT STATUS
+========================================= */
+
+.shipment-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 20px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.shipment-status-dispatched,
+.shipment-status-in_transit {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.shipment-status-out_for_delivery {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.shipment-status-delivered {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.shipment-completed,
+.shipment-waiting {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #047857;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.shipment-waiting {
+  color: #a16207;
+}
+
+/* =========================================
+   ALERTS
+========================================= */
+
+.shipment-alert {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.shipment-error {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.shipment-success {
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+/* =========================================
+   LOADING
+========================================= */
+
+.shipment-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 300px;
+  color: var(--shipment-muted);
+  font-size: 14px;
+}
+
+.shipment-spinner {
+  animation: shipment-spin 1s linear infinite;
+}
+
+@keyframes shipment-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .shipment-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .manufacturer-shipment-page {
+    padding: 20px 14px;
+  }
+
+  .manufacturer-shipment-header {
+    flex-direction: column;
+  }
+
+  .shipment-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shipment-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shipment-order-card {
+    grid-template-columns: 1fr;
+  }
+
+  .shipment-order-action {
+    justify-content: flex-start;
+  }
+
+  .shipment-full-width {
+    grid-column: auto;
+  }
+
+  .shipment-section {
+    padding: 17px;
+  }
+
+  .shipment-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .manufacturer-shipment-page {
+    padding: 18px 12px;
+  }
+
+  .manufacturer-shipment-header h1 {
+    font-size: 23px;
+  }
+
+  .shipment-section {
+    padding: 14px;
+  }
+}

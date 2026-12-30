@@ -1,0 +1,229 @@
+
+.rfq-details-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+  color: #1e293b;
+}
+
+/* Back button */
+.rfq-details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  margin-bottom: 28px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.rfq-details-back:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+/* Page header */
+.rfq-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.rfq-details-id {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.rfq-details-header h1 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.rfq-details-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.rfq-details-status {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Detail cards */
+.rfq-details-card {
+  padding: 26px;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.rfq-details-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #2563eb;
+}
+
+.rfq-details-section-heading h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.rfq-details-description {
+  margin: 0 0 24px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Information grid */
+.rfq-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.rfq-details-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.rfq-details-grid span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.rfq-details-grid strong {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Inspection text */
+.rfq-details-card > p:not(.rfq-details-description) {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Buyer anonymity notice */
+.rfq-details-anonymous {
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+}
+
+.rfq-details-anonymous strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #1e40af;
+  font-size: 14px;
+}
+
+.rfq-details-anonymous p {
+  margin: 0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Submit quotation button */
+.rfq-details-submit-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 14px 22px;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.rfq-details-submit-button:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.18);
+}
+
+.rfq-details-submit-button:focus-visible,
+.rfq-details-back:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.25);
+  outline-offset: 3px;
+}
+
+/* Error and loading */
+.rfq-details-error {
+  padding: 20px;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Responsive layout */
+@media (max-width: 650px) {
+  .rfq-details-page {
+    padding: 18px;
+  }
+
+  .rfq-details-header {
+    flex-direction: column;
+  }
+
+  .rfq-details-header h1 {
+    font-size: 23px;
+  }
+
+  .rfq-details-card {
+    padding: 20px;
+  }
+
+  .rfq-details-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

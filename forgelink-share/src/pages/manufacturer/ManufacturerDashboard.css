@@ -1,0 +1,298 @@
+
+/* =========================================
+   FORGELINK - MANUFACTURER DASHBOARD CONTENT
+========================================= */
+
+.manufacturer-dashboard-content {
+  max-width: 1500px;
+  margin: auto;
+  padding: 34px 36px;
+  color: #202124;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* WELCOME SECTION */
+
+.manufacturer-dashboard-content .dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.manufacturer-dashboard-content .welcome-eyebrow {
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+
+.manufacturer-dashboard-content .dashboard-welcome h1 {
+  color: #17324d;
+  font-size: clamp(22px, 2.5vw, 29px);
+  letter-spacing: -0.7px;
+  margin-bottom: 10px;
+}
+
+.manufacturer-dashboard-content .dashboard-welcome p:not(.welcome-eyebrow) {
+  max-width: 650px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ADD PRODUCT BUTTON */
+
+.manufacturer-dashboard-content .dashboard-primary-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.manufacturer-dashboard-content .dashboard-primary-btn:hover {
+  background: #1d4ed8;
+}
+
+/* STATISTICS CARDS */
+
+.manufacturer-dashboard-content .dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 34px;
+}
+
+.manufacturer-dashboard-content .dashboard-stat-card {
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 10px;
+  min-width: 0;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.manufacturer-dashboard-content .dashboard-stat-card:hover {
+  border-color: #b7cdf8;
+  transform: translateY(-2px);
+}
+
+.manufacturer-dashboard-content .stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.manufacturer-dashboard-content .stat-icon {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: #eff4ff;
+  color: #2563eb;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.manufacturer-dashboard-content .dashboard-stat-card h2 {
+  color: #17324d;
+  font-size: 27px;
+  margin: 17px 0 5px;
+}
+
+.manufacturer-dashboard-content .dashboard-stat-card p {
+  color: #8491a2;
+  font-size: 11px;
+}
+
+/* QUICK ACTIONS */
+
+.manufacturer-dashboard-content .dashboard-section-heading {
+  margin: 30px 0 17px;
+}
+
+.manufacturer-dashboard-content .dashboard-section-heading h2 {
+  color: #17324d;
+  font-size: 19px;
+  margin-bottom: 6px;
+}
+
+.manufacturer-dashboard-content .dashboard-section-heading p {
+  color: #718096;
+  font-size: 12px;
+}
+
+.manufacturer-dashboard-content .dashboard-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.manufacturer-dashboard-content .dashboard-action-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.manufacturer-dashboard-content .dashboard-action-card:hover {
+  border-color: #9bb8f7;
+  transform: translateY(-2px);
+}
+
+.manufacturer-dashboard-content .action-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #eff4ff;
+  color: #2563eb;
+  border-radius: 9px;
+}
+
+.manufacturer-dashboard-content .dashboard-action-card h3 {
+  color: #24364b;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.manufacturer-dashboard-content .dashboard-action-card p {
+  color: #718096;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.manufacturer-dashboard-content .action-arrow {
+  margin-left: auto;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+/* INFORMATION NOTE */
+
+.manufacturer-dashboard-content .dashboard-note {
+  margin-top: 25px;
+  padding: 17px 20px;
+  background: #f0f5ff;
+  border: 1px solid #dbe7ff;
+  border-radius: 9px;
+}
+
+.manufacturer-dashboard-content .dashboard-note strong {
+  color: #17324d;
+  font-size: 12px;
+}
+
+.manufacturer-dashboard-content .dashboard-note p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .manufacturer-dashboard-content .dashboard-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .manufacturer-dashboard-content {
+    padding: 22px 16px;
+  }
+
+  .manufacturer-dashboard-content .dashboard-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .manufacturer-dashboard-content .dashboard-actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 450px) {
+  .manufacturer-dashboard-content .dashboard-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.dashboard-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  background: #ffffff;
+  color: #334155;
+  border: 1px solid #dbe1e8;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dashboard-refresh-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: #1e40af;
+}
+
+.dashboard-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dashboard-refresh-spinner {
+  animation: dashboard-spin 1s linear infinite;
+}
+
+@keyframes dashboard-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-header-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}

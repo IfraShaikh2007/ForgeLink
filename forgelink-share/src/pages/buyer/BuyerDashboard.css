@@ -1,0 +1,335 @@
+
+/* =========================================
+   BUYER DASHBOARD
+   FORGELINK — PROFESSIONAL LIGHT THEME
+========================================= */
+
+.bd-content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0;
+  color: #334155;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.bd-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.bd-eyebrow {
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.bd-page-heading h1 {
+  margin: 0;
+  color: #17324d;
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.bd-page-heading p {
+  margin: 9px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   PRIMARY BUTTON
+========================================= */
+
+.bd-primary-button {
+  min-height: 42px;
+  padding: 11px 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-shrink: 0;
+  border: 1px solid #2563eb;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.bd-primary-button:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.bd-primary-button span {
+  font-size: 19px;
+  line-height: 1;
+}
+
+/* =========================================
+   DASHBOARD SECTIONS
+========================================= */
+
+.bd-section {
+  margin-bottom: 34px;
+}
+
+.bd-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.bd-section-heading h2 {
+  margin: 0;
+  color: #17324d;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.bd-section-heading p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   QUICK ACTION GRID
+========================================= */
+
+.bd-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.bd-action-card {
+  min-width: 0;
+  min-height: 112px;
+  padding: 21px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease,
+              transform 0.2s ease;
+}
+
+.bd-action-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+  transform: translateY(-2px);
+}
+
+.bd-action-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.bd-action-icon.file {
+  background: #f0f9ff;
+  color: #0284c7;
+}
+
+.bd-action-icon.quote {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.bd-action-icon.package {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.bd-action-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.bd-action-text h3 {
+  margin: 0 0 6px;
+  color: #17324d;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.bd-action-text p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.bd-action-arrow {
+  flex-shrink: 0;
+  color: #94a3b8;
+  font-size: 20px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.bd-action-card:hover .bd-action-arrow {
+  color: #2563eb;
+  transform: translateX(3px);
+}
+
+/* =========================================
+   RFQ OVERVIEW CARD
+========================================= */
+
+.bd-rfq-overview-card {
+  min-height: 155px;
+  padding: 26px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 10px;
+}
+
+.bd-rfq-overview-info {
+  min-width: 0;
+}
+
+.bd-rfq-overview-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.bd-rfq-overview-info h3 {
+  margin: 0;
+  color: #17324d;
+  font-size: 36px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.bd-rfq-overview-info p {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   INFORMATION PANEL
+========================================= */
+
+.bd-information-panel {
+  padding: 21px 23px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 9px;
+  margin-bottom: 10px;
+}
+
+.bd-information-icon {
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bd-information-panel h3 {
+  margin: 1px 0 6px;
+  color: #17324d;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bd-information-panel p {
+  max-width: 850px;
+  margin: 0;
+  color: #52677f;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .bd-action-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .bd-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 28px;
+  }
+
+  .bd-page-heading h1 {
+    font-size: 26px;
+  }
+
+  .bd-primary-button {
+    width: 100%;
+  }
+
+  .bd-rfq-overview-card {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .bd-rfq-overview-card .bd-primary-button {
+    width: 100%;
+  }
+
+  .bd-action-card {
+    padding: 17px;
+  }
+
+  .bd-information-panel {
+    padding: 17px;
+  }
+}

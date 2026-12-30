@@ -1,0 +1,411 @@
+
+.buyer-payment-page {
+    padding: 28px 32px;
+    background: #f7f8fa;
+    min-height: 100vh;
+    color: #263445;
+    font-family: Inter, Arial, sans-serif;
+}
+
+.buyer-payment-header {
+    margin-bottom: 28px;
+}
+
+.buyer-payment-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    color: #526579;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 22px;
+    padding: 0;
+}
+
+.buyer-payment-back:hover {
+    color: #2563eb;
+}
+
+.buyer-payment-header h1 {
+    font-size: 26px;
+    font-weight: 650;
+    margin: 0 0 7px;
+    color: #17324d;
+}
+
+.buyer-payment-header p,
+.buyer-payment-section-heading p {
+    color: #758397;
+    font-size: 14px;
+    margin: 0;
+}
+
+.buyer-payment-loading {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #64748b;
+}
+
+.spin {
+    animation: buyer-payment-spin 1s linear infinite;
+}
+
+@keyframes buyer-payment-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.buyer-payment-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.buyer-payment-alert.error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.buyer-payment-alert.success {
+    background: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+.buyer-payment-empty {
+    max-width: 520px;
+    margin: 70px auto;
+    padding: 40px 30px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e8ebef;
+    border-radius: 12px;
+}
+
+.buyer-payment-empty-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.buyer-payment-empty h2 {
+    color: #17324d;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.buyer-payment-empty p {
+    color: #758397;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 24px;
+}
+
+.buyer-payment-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    background: #fff;
+    padding: 23px;
+    border: 1px solid #e8ebef;
+    border-radius: 10px;
+    margin-bottom: 28px;
+}
+
+.buyer-payment-summary > div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.buyer-payment-label {
+    color: #8793a3;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.buyer-payment-summary h2 {
+    color: #17324d;
+    font-size: 24px;
+    margin: 0;
+}
+
+.buyer-payment-summary h3 {
+    color: #263445;
+    font-size: 19px;
+    margin: 0;
+}
+
+.buyer-payment-section {
+    background: #fff;
+    border: 1px solid #e8ebef;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 25px;
+}
+
+.buyer-payment-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.buyer-payment-section-heading h2 {
+    font-size: 19px;
+    color: #17324d;
+    margin: 0 0 7px;
+}
+
+.buyer-payment-milestones {
+    display: grid;
+    gap: 15px;
+}
+
+.buyer-payment-milestone {
+    padding: 20px;
+    border: 1px solid #e8ebef;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.buyer-payment-milestone-top {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.buyer-payment-milestone-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.buyer-payment-milestone-info {
+    flex: 1;
+}
+
+.buyer-payment-milestone-info h3 {
+    font-size: 15px;
+    color: #263445;
+    margin: 0 0 5px;
+}
+
+.buyer-payment-milestone-info span {
+    font-size: 12px;
+    color: #8793a3;
+}
+
+.buyer-payment-milestone-amount {
+    margin: 17px 0 7px;
+    font-size: 22px;
+    font-weight: 650;
+    color: #17324d;
+}
+
+.buyer-payment-milestone-date {
+    font-size: 12px;
+    color: #8793a3;
+}
+
+.buyer-payment-status {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.buyer-payment-status.paid,
+.buyer-payment-status.success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.buyer-payment-status.pending {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.buyer-payment-status.failed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.buyer-payment-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 17px;
+    border-top: 1px solid #edf0f3;
+}
+
+.buyer-payment-action label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #526579;
+}
+
+.buyer-payment-action select {
+    min-width: 155px;
+    padding: 10px 12px;
+    border: 1px solid #d9e0e8;
+    border-radius: 7px;
+    background: #fff;
+    color: #263445;
+    outline: none;
+}
+
+.buyer-payment-action select:focus {
+    border-color: #2563eb;
+}
+
+.buyer-payment-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.buyer-payment-primary:hover {
+    background: #1d4ed8;
+}
+
+.buyer-payment-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.buyer-payment-refresh {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 12px;
+    border: 1px solid #d9e0e8;
+    border-radius: 7px;
+    background: #fff;
+    color: #526579;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.buyer-payment-refresh:hover {
+    background: #f8fafc;
+}
+
+.buyer-payment-no-transactions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 35px 15px;
+    color: #94a3b8;
+}
+
+.buyer-payment-no-transactions p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.buyer-payment-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.buyer-payment-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.buyer-payment-table th {
+    padding: 13px 12px;
+    background: #f8fafc;
+    color: #718096;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 650;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e8ebef;
+}
+
+.buyer-payment-table td {
+    padding: 14px 12px;
+    color: #526579;
+    font-size: 12px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.buyer-payment-table tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .buyer-payment-page {
+        padding: 20px 15px;
+    }
+
+    .buyer-payment-summary {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .buyer-payment-section {
+        padding: 17px;
+    }
+
+    .buyer-payment-milestone-top {
+        flex-wrap: wrap;
+    }
+
+    .buyer-payment-action {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .buyer-payment-action select,
+    .buyer-payment-action button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,314 @@
+
+
+
+/* =========================================
+   BUYER LAYOUT — GLOBAL DESIGN
+========================================= */
+
+.buyer-layout {
+  --buyer-primary: #2563eb;
+  --buyer-primary-hover: #1d4ed8;
+  --buyer-heading: #17324d;
+  --buyer-text: #334155;
+  --buyer-muted: #64748b;
+  --buyer-border: #e8ebef;
+  --buyer-background: #f7f8fa;
+  --buyer-surface: #ffffff;
+  --buyer-hover: #f1f5f9;
+  --buyer-active: #eff6ff;
+
+  min-height: 100vh;
+  display: flex;
+  background: var(--buyer-background);
+  color: var(--buyer-text);
+  font-family: Inter, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.buyer-layout *,
+.buyer-layout *::before,
+.buyer-layout *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SIDEBAR — PRESERVED
+========================================= */
+
+.buyer-layout .buyer-sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  background: var(--buyer-surface);
+  color: var(--buyer-text);
+  border-right: 1px solid var(--buyer-border);
+}
+
+.buyer-logo {
+  margin: 0 10px 48px;
+  color: var(--buyer-heading);
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  text-decoration: none;
+}
+
+.buyer-logo span {
+  color: var(--buyer-primary);
+}
+
+.buyer-sidebar-label {
+  padding: 0 12px;
+  margin-bottom: 15px;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.buyer-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.buyer-navigation a,
+.buyer-sidebar-bottom a,
+.buyer-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px;
+  border-radius: 8px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.buyer-navigation a:hover,
+.buyer-sidebar-bottom a:hover,
+.buyer-logout:hover {
+  background: var(--buyer-hover);
+  color: var(--buyer-primary-hover);
+}
+
+.buyer-navigation a.active {
+  background: var(--buyer-active);
+  color: var(--buyer-primary);
+  font-weight: 600;
+}
+
+.buyer-sidebar-bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.buyer-logout {
+  width: 100%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.buyer-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  background: var(--buyer-background);
+}
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.buyer-topbar {
+  min-height: 82px;
+  padding: 16px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-shrink: 0;
+  background: var(--buyer-surface);
+  border-bottom: 1px solid var(--buyer-border);
+}
+
+.buyer-topbar-label {
+  margin-bottom: 5px;
+  color: var(--buyer-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.buyer-topbar h2 {
+  margin: 0;
+  color: var(--buyer-heading);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.buyer-user-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.buyer-user-area strong {
+  display: block;
+  color: var(--buyer-heading);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.buyer-user-area p {
+  margin: 3px 0 0;
+  color: var(--buyer-muted);
+  font-size: 12px;
+}
+
+.buyer-avatar {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--buyer-active);
+  color: var(--buyer-primary);
+  font-weight: 700;
+}
+
+.buyer-switch-btn {
+  padding: 9px 13px;
+  border: 1px solid #d8e0eb;
+  border-radius: 7px;
+  background: var(--buyer-surface);
+  color: var(--buyer-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.buyer-switch-btn:hover {
+  background: var(--buyer-active);
+  border-color: var(--buyer-primary);
+}
+
+/* =========================================
+   PAGE CONTENT
+========================================= */
+
+.buyer-page-content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 16px 36px 34px;
+  flex: 1;
+}
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.buyer-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buyer-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: var(--buyer-active);
+  color: var(--buyer-primary);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.buyer-breadcrumb a:hover {
+  background: #dbeafe;
+  color: var(--buyer-primary-hover);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 760px) {
+  .buyer-layout {
+    flex-direction: column;
+  }
+
+  .buyer-layout .buyer-sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 18px;
+    border-right: none;
+    border-bottom: 1px solid var(--buyer-border);
+  }
+
+  .buyer-logo {
+    margin: 0 8px 20px;
+  }
+
+  .buyer-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .buyer-sidebar-bottom {
+    margin-top: 18px;
+  }
+
+  .buyer-topbar {
+    padding: 16px 20px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .buyer-user-area {
+    flex-wrap: wrap;
+  }
+
+  .buyer-page-content {
+    padding: 16px 16px 22px;
+  }
+}
+
+@media (max-width: 420px) {
+  .buyer-navigation {
+    grid-template-columns: 1fr;
+  }
+
+  .buyer-topbar {
+    padding: 16px;
+  }
+
+  .buyer-page-content {
+    padding: 14px 14px 20px;
+  }
+}

@@ -1,0 +1,631 @@
+
+
+```css
+/* =========================================
+   BUYER PRODUCTION TRACKING
+   FORGELINK — PROFESSIONAL LIGHT THEME
+========================================= */
+
+.buyer-production-page {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0;
+  color: #334155;
+  font-family: Inter, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.buyer-production-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.buyer-production-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.buyer-production-eyebrow {
+  margin: 0 0 9px;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.buyer-production-header h1 {
+  margin: 0;
+  color: #17324d;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.buyer-production-header > div > p:last-child {
+  margin: 9px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.buyer-production-refresh,
+.buyer-production-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #d8e0eb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.buyer-production-refresh:hover,
+.buyer-production-back:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #2563eb;
+}
+
+.buyer-production-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buyer-production-back {
+  margin-bottom: 24px;
+}
+
+/* =========================================
+   SUMMARY
+========================================= */
+
+.buyer-production-summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: fit-content;
+  min-width: 230px;
+  padding: 17px 21px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 11px;
+}
+
+.buyer-production-summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.buyer-production-summary span {
+  display: block;
+  margin-bottom: 4px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.buyer-production-summary strong {
+  color: #17324d;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.buyer-production-toolbar {
+  display: flex;
+  margin-bottom: 18px;
+}
+
+.buyer-production-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 370px;
+  max-width: 100%;
+  padding: 0 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #94a3b8;
+}
+
+.buyer-production-search:focus-within {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.buyer-production-search input {
+  width: 100%;
+  height: 43px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #334155;
+  font-size: 13px;
+}
+
+.buyer-production-search input::placeholder {
+  color: #94a3b8;
+}
+
+/* =========================================
+   ORDER CARD
+========================================= */
+
+.buyer-production-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.buyer-production-order-card {
+  padding: 22px 24px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 11px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buyer-production-order-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.buyer-production-order-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.buyer-production-order-id {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.buyer-production-order-main h3 {
+  margin: 8px 0 7px;
+  color: #17324d;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.buyer-production-order-main p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.buyer-production-order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f4;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.buyer-production-view-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid #bfdbfe;
+  border-radius: 7px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.buyer-production-view-button:hover {
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+/* =========================================
+   STATUS BADGES
+========================================= */
+
+.buyer-production-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.milestone-approved {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.milestone-submitted,
+.milestone-pending {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.milestone-rejected,
+.milestone-rework-required {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.milestone-not-started {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+/* =========================================
+   DETAILS PAGE
+========================================= */
+
+.buyer-production-details {
+  width: 100%;
+}
+
+.buyer-production-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 28px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 11px;
+}
+
+.buyer-production-detail-header h2 {
+  margin: 9px 0 6px;
+  color: #17324d;
+  font-size: 23px;
+}
+
+.buyer-production-detail-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.buyer-production-section-title {
+  margin: 0 0 18px;
+  color: #17324d;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+/* =========================================
+   MILESTONES
+========================================= */
+
+.buyer-production-milestone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.buyer-production-milestone-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 11px;
+}
+
+.buyer-production-milestone-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.buyer-production-milestone-id {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.buyer-production-milestone-heading h4 {
+  margin: 7px 0 0;
+  color: #17324d;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =========================================
+   MILESTONE FEEDBACK
+========================================= */
+
+.buyer-production-milestone-info {
+  padding: 15px 17px;
+  margin-top: 14px;
+  background: #f8fafc;
+  border: 1px solid #e8ebef;
+  border-radius: 8px;
+}
+
+.buyer-production-milestone-info strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.buyer-production-milestone-info p {
+  margin: 0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.buyer-production-milestone-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 14px 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* =========================================
+   SUBMISSIONS
+========================================= */
+
+.buyer-production-submissions {
+  padding-top: 17px;
+  border-top: 1px solid #edf0f4;
+}
+
+.buyer-production-submissions h5 {
+  margin: 0 0 14px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.buyer-production-no-submissions {
+  padding: 18px;
+  margin: 0;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.buyer-production-submission-card {
+  padding: 18px;
+  margin-bottom: 13px;
+  background: #fcfdff;
+  border: 1px solid #e8ebef;
+  border-radius: 9px;
+}
+
+.buyer-production-submission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.buyer-production-submission-header > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.buyer-production-submission-header strong {
+  color: #334155;
+  font-size: 13px;
+}
+
+.buyer-production-submission-header > div > span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* =========================================
+   EVIDENCE
+========================================= */
+
+.buyer-production-evidence {
+  padding: 15px 0;
+}
+
+.buyer-production-evidence > strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #334155;
+  font-size: 12px;
+}
+
+.buyer-production-evidence > p {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.buyer-production-evidence-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  margin-top: 8px;
+  background: #f8fafc;
+  border: 1px solid #e8ebef;
+  border-radius: 7px;
+  color: #64748b;
+}
+
+.buyer-production-evidence-file > span {
+  flex: 1;
+  min-width: 0;
+  color: #334155;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.buyer-production-evidence-file button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buyer-production-evidence-file button:hover {
+  background: #eff6ff;
+}
+
+.buyer-production-evidence-file button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   REVIEW PANEL
+========================================= */
+
+.buyer-production-review-panel {
+  padding: 18px;
+  margin-top: 15px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.buyer-production-review-panel label {
+  display: block;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.buyer-production-review-panel textarea {
+  display: block;
+  width: 100%;
+  min-height: 85px;
+  padding: 12px;
+  margin-top: 9px;
+  border: 1px solid #d8e0eb;
+  border-radius: 7px;
+  outline: none;
+  background: #ffffff;
+  color: #334155;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.buyer-production-review-panel textarea:focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.buyer-production-review-hint {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.buyer-production-review-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.buyer-production-approve-button,
+.buyer-production-reject-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.buyer-production-approve-button {
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.buyer-production-approve-button:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.buyer-production-reject-button {
+  border: 1px solid #fecaca;
+  background: #ffffff;
+  color: #b91c1c;
+}
+
+.buyer-production-reject-button:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+}
+
+.buyer-production-

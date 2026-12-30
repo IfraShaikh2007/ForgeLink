@@ -1,0 +1,260 @@
+
+/* =========================================
+   FORGELINK - CREATE RFQ PAGE
+   Enterprise Buyer Interface
+========================================= */
+
+.rfq-create-page {
+  min-height: 100vh;
+  padding: 42px 6%;
+  background: #f7f8fa;
+  color: #202124;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* PAGE HEADER */
+
+.rfq-create-header {
+  max-width: 1050px;
+  margin: 0 auto 30px;
+}
+
+.rfq-back-link {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rfq-back-link:hover {
+  text-decoration: underline;
+}
+
+.rfq-create-header h1 {
+  margin: 0;
+  color: #17324d;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.rfq-create-header p {
+  margin-top: 11px;
+  color: #788391;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* FORM CONTAINER */
+
+.rfq-create-form {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* FORM SECTIONS */
+
+.rfq-form-section {
+  margin-bottom: 22px;
+  padding: 27px 30px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 9px;
+  box-shadow: 0 3px 12px rgba(23, 50, 77, 0.025);
+}
+
+.rfq-form-section h2 {
+  margin: 0 0 7px;
+  color: #23364b;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.rfq-form-section > p {
+  margin: 0 0 23px;
+  color: #8993a0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* LABELS */
+
+.rfq-form-section label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #344256;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* INPUTS AND TEXTAREAS */
+
+.rfq-form-section input,
+.rfq-form-section textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #dfe4eb;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #263648;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.rfq-form-section input {
+  min-height: 43px;
+}
+
+.rfq-form-section textarea {
+  min-height: 105px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.rfq-form-section input::placeholder,
+.rfq-form-section textarea::placeholder {
+  color: #a0a9b5;
+}
+
+.rfq-form-section input:focus,
+.rfq-form-section textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+/* TWO-COLUMN FIELDS */
+
+.rfq-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.rfq-form-grid > div {
+  min-width: 0;
+}
+
+/* ERROR MESSAGE */
+
+.rfq-error-message {
+  margin-bottom: 20px;
+  padding: 14px 17px;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* FORM ACTIONS */
+
+.rfq-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 13px;
+  max-width: 1050px;
+  margin: 25px auto 0;
+  padding-bottom: 25px;
+}
+
+.rfq-cancel-button,
+.rfq-form-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 125px;
+  min-height: 43px;
+  padding: 0 20px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.rfq-cancel-button {
+  border: 1px solid #d7e1f1;
+  background: #ffffff;
+  color: #53657a;
+}
+
+.rfq-cancel-button:hover {
+  background: #f1f5fd;
+  border-color: #b8c8df;
+}
+
+.rfq-form-actions button {
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.rfq-form-actions button:hover:not(:disabled) {
+  border-color: #1d4ed8;
+  background: #1d4ed8;
+}
+
+.rfq-form-actions button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+  .rfq-create-page {
+    padding: 25px 16px;
+  }
+
+  .rfq-create-header h1 {
+    font-size: 24px;
+  }
+
+  .rfq-form-section {
+    padding: 22px 18px;
+  }
+
+  .rfq-form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .rfq-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .rfq-cancel-button,
+  .rfq-form-actions button {
+    width: 100%;
+  }
+}
+.rfq-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #eaf1ff;
+  color: #2563eb;
+  border: 1px solid #cddcff;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.rfq-back-link:hover {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  transform: translateY(-1px);
+}
